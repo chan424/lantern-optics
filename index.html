@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lantern Optics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lantern Optics</h1>
+    <p>A classroom bench for reflection and refraction. Everything stays in this browser.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <div class="control-group">
+        <label for="surface">Surface</label>
+        <select id="surface">
+          <option value="mirror">Mirror (reflection)</option>
+          <option value="glass">Air to glass</option>
+          <option value="water">Air to water</option>
+          <option value="exit">Glass to air</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="angle">Angle of incidence: <span id="angle-value">30</span>°</label>
+        <input type="range" id="angle" min="0" max="80" value="30" step="1">
+      </div>
+
+      <div class="control-group">
+        <button id="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="bench">
+      <canvas id="optics" width="800" height="500"></canvas>
+    </section>
+
+    <section class="readout">
+      <div class="card">
+        <h2>Measured</h2>
+        <p>Incidence: <strong id="i-angle">30</strong>°</p>
+        <p>Reflection: <strong id="r-angle">30</strong>°</p>
+        <p>Refraction: <strong id="t-angle">—</strong></p>
+      </div>
+      <div class="card">
+        <h2>Notes</h2>
+        <p id="notes">Equal angles of incidence and reflection.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Lantern Optics · local only · no accounts</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
